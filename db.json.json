@@ -1,0 +1,133 @@
+
+{
+  "songs": [
+    {
+      "id": "1",
+      "title": "Provenza",
+      "artist": {
+        "name": "Karol G",
+        "country": "Colombia"
+      },
+      "category": "Reguetón",
+      "mood": "Alegre",
+      "duration": 210,
+      "album": "Mañana Será Bonito",
+      "year": 2023,
+      "tags": ["Urbano", "Verano", "Popular"],
+      "description": "Una canción urbana con un ritmo tropical.",
+      "favorite": true
+    },
+    {
+      "id": "2",
+      "title": "Tití Me Preguntó",
+      "artist": {
+        "name": "Bad Bunny",
+        "country": "Puerto Rico"
+      },
+      "category": "Reguetón",
+      "mood": "Fiesta",
+      "duration": 243,
+      "album": "Un Verano Sin Ti",
+      "year": 2022,
+      "tags": ["Urbano", "Fiesta"],
+      "description": "Una canción urbana de ritmo movido.",
+      "favorite": false
+    },
+    {
+      "id": "3",
+      "title": "Cuando Nadie Ve",
+      "artist": {
+        "name": "Morat",
+        "country": "Colombia"
+      },
+      "category": "Pop latino",
+      "mood": "Romántico",
+      "duration": 220,
+      "album": "Balas Perdidas",
+      "year": 2018,
+      "tags": ["Pop", "Romance"],
+      "description": "Una canción pop con temática romántica.",
+      "favorite": true
+    },
+    {
+      "id": "4",
+      "title": "Acróstico",
+      "artist": {
+        "name": "Shakira",
+        "country": "Colombia"
+      },
+      "category": "Pop",
+      "mood": "Emotivo",
+      "duration": 170,
+      "album": "Las Mujeres Ya No Lloran",
+      "year": 2023,
+      "tags": ["Pop", "Familia"],
+      "description": "Una canción emotiva de estilo pop.",
+      "favorite": false
+    },
+    {
+      "id": "5",
+      "title": "La Bachata",
+      "artist": {
+        "name": "Manuel Turizo",
+        "country": "Colombia"
+      },
+      "category": "Bachata",
+      "mood": "Romántico",
+      "duration": 162,
+      "album": "2000",
+      "year": 2022,
+      "tags": ["Bachata", "Romance"],
+      "description": "Una canción de ritmo bachatero.",
+      "favorite": false
+    },
+    {
+      "id": "6",
+      "title": "Vivir Mi Vida",
+      "artist": {
+        "name": "Marc Anthony",
+        "country": "Estados Unidos"
+      },
+      "category": "Salsa",
+      "mood": "Alegre",
+      "duration": 252,
+      "album": "3.0",
+      "year": 2013,
+      "tags": ["Salsa", "Alegría"],
+      "description": "Una canción de salsa con un mensaje positivo.",
+      "favorite": true
+    },
+    {
+      "id": "7",
+      "title": "La Bicicleta",
+      "artist": {
+        "name": "Carlos Vives",
+        "country": "Colombia"
+      },
+      "category": "Vallenato",
+      "mood": "Alegre",
+      "duration": 225,
+      "album": "Vives",
+      "year": 2017,
+      "tags": ["Vallenato", "Tropical"],
+      "description": "Una canción de sonidos colombianos.",
+      "favorite": false
+    },
+    {
+      "id": "8",
+      "title": "Mi Ex Tenía Razón",
+      "artist": {
+        "name": "Karol G",
+        "country": "Colombia"
+      },
+      "category": "Pop latino",
+      "mood": "Romántico",
+      "duration": 155,
+      "album": "Mañana Será Bonito",
+      "year": 2023,
+      "tags": ["Pop", "Amor"],
+      "description": "Una canción de pop latino.",
+      "favorite": false
+    }
+  ]
+}

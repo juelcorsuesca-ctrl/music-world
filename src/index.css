@@ -1,0 +1,268 @@
+
+@import "tailwindcss";
+
+/* CONFIGURACIÓN GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+  scrollbar-color: #7133a8 #10101a;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at top left, rgba(105, 35, 160, 0.12), transparent 35%),
+    #10101a;
+  color: #fff;
+  line-height: 1.6;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* IMÁGENES */
+img {
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+/* BOTONES */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #c084fc;
+  outline-offset: 3px;
+}
+
+/* CAMPOS */
+input,
+select,
+textarea {
+  font-family: inherit;
+  max-width: 100%;
+}
+
+input::placeholder {
+  color: #85859a;
+}
+
+/* TÍTULOS */
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+  min-width: 0;
+  width: 100%;
+}
+
+/* ENCABEZADO */
+header {
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.18);
+}
+
+header input {
+  min-width: 0;
+}
+
+/* MENÚ LATERAL */
+aside {
+  background: rgba(18, 18, 30, 0.75);
+}
+
+aside nav button {
+  min-height: 44px;
+}
+
+aside nav button:hover {
+  transform: translateX(3px);
+}
+
+/* MENÚ MÓVIL */
+@media (max-width: 767px) {
+  header > div {
+    padding: 12px 16px;
+  }
+
+  header input {
+    font-size: 14px;
+  }
+
+  main {
+    padding: 20px 16px !important;
+  }
+}
+
+/* BIENVENIDA */
+.welcome-banner {
+  margin-bottom: 0;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+}
+
+.welcome-banner h2 {
+  max-width: 700px;
+  letter-spacing: -1px;
+}
+
+.welcome-banner button {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ESTADÍSTICAS */
+.stats-container {
+  margin-top: 0;
+}
+
+.stats-container > div {
+  min-width: 0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.stats-container > div:hover {
+  transform: translateY(-4px);
+}
+
+/* TARJETAS DE CANCIONES Y ÁLBUMES */
+.song-card {
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.song-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(112, 45, 170, 0.16);
+}
+
+.song-card img {
+  transition: transform 0.4s ease;
+}
+
+.song-card:hover img {
+  transform: scale(1.04);
+}
+
+/* SELECTOR DE GÉNERO */
+select {
+  cursor: pointer;
+}
+
+select option {
+  background: #1c1c2b;
+  color: white;
+}
+
+/* MODAL */
+iframe {
+  max-width: 100%;
+}
+
+/* BARRA DE DESPLAZAMIENTO */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #10101a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #63318c;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #914bc5;
+}
+
+/* TABLETAS */
+@media (max-width: 1024px) {
+  .welcome-banner {
+    min-height: 230px;
+  }
+
+  .song-card {
+    padding: 16px;
+  }
+}
+
+/* CELULARES */
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+
+  .welcome-banner {
+    min-height: 0;
+    padding: 28px 22px !important;
+    border-radius: 22px !important;
+  }
+
+  .welcome-banner h2 {
+    font-size: 2rem;
+    letter-spacing: -0.5px;
+  }
+
+  .welcome-banner p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .stats-container {
+    gap: 12px;
+  }
+
+  .stats-container > div {
+    padding: 16px;
+  }
+
+  .song-card {
+    padding: 14px;
+  }
+
+  #canciones {
+    scroll-margin-top: 90px;
+  }
+
+  #albumes {
+    scroll-margin-top: 90px;
+  }
+}
+
+/* CELULARES PEQUEÑOS */
+@media (max-width: 380px) {
+  .welcome-banner h2 {
+    font-size: 1.7rem;
+  }
+
+  main {
+    padding: 16px 12px !important;
+  }
+}
